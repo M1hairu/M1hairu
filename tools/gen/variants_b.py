@@ -264,7 +264,7 @@ def boot(m):
         ("", "", ""),
         ("  [ok]  operator ....... M1HAIRU / M1X", ASH, "ok"),
         ("  [ok]  field .......... SYSTEMS · SIGNAL · VISUAL_INTERFACES", ASH, "ok"),
-        ("  [ok]  base ........... INFORMATION_SECURITY / BSC", ASH, "ok"),
+        ("  [ok]  base ........... ITMO_UNIVERSITY · INFORMATION_SECURITY / BSC", ASH, "ok"),
         ("  [ok]  signal_log ..... " + f"{m['total']} CONTRIBUTIONS / 53W", ASH, "ok"),
         ("  [··]  state .......... TRANSMITTING", SIGNAL, "run"),
     ]

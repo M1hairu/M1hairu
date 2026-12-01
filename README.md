@@ -1,10 +1,11 @@
 <img alt="m1x — a Schwarzschild black hole, photon geodesics integrated per pixel" src="https://raw.githubusercontent.com/M1hairu/M1hairu/main/.assets/header.gif" width="100%">
 
-<img alt="$ boot --profile M1HAIRU — operator M1HAIRU / M1X, field SYSTEMS · SIGNAL · VISUAL_INTERFACES, base INFORMATION_SECURITY / BSC, state TRANSMITTING" src="https://raw.githubusercontent.com/M1hairu/M1hairu/main/.assets/boot.svg" width="100%">
+<img alt="$ boot --profile M1HAIRU — operator M1HAIRU / M1X, field SYSTEMS · SIGNAL · VISUAL_INTERFACES, base ITMO_UNIVERSITY · INFORMATION_SECURITY / BSC, state TRANSMITTING" src="https://raw.githubusercontent.com/M1hairu/M1hairu/main/.assets/boot.svg" width="100%">
 
-I build systems that have to hold up twice — once as engineering, once as something
-you actually look at. Encrypted storage that survives losing nodes, receivers that pull
-aircraft out of the air, and interfaces that behave like archives, not pages.
+ITMO University student. I build systems that have to hold up twice — once as
+engineering, once as something you actually look at. Encrypted storage that survives
+losing nodes, receivers that pull aircraft out of the air, and interfaces that behave
+like archives, not pages.
 
 ---
 
